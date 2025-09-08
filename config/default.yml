@@ -1,0 +1,6 @@
+# Write it!
+
+Layout/DeepIndent:
+  Description: "Don't leave deep indentation created by human or auto-formatting tools."
+  Enabled: true
+  VersionAdded: '0.1.0'

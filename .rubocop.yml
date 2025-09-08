@@ -1,0 +1,7 @@
+plugins:
+  - rubocop-internal_affairs
+  - rubocop-deep_indent
+
+Naming/FileName:
+  Exclude:
+    - lib/rubocop-deep_indent.rb
