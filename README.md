@@ -1,4 +1,4 @@
-# Rubocop::DeepIndent
+# RuboCop::DeepIndent
 
 TODO: Delete this and the text below, and describe your gem
 

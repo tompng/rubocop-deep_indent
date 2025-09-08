@@ -2,7 +2,7 @@
 
 require_relative "deep_indent/version"
 
-module Rubocop
+module RuboCop
   module DeepIndent
     class Error < StandardError; end
     # Your code goes here...
